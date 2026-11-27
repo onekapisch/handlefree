@@ -19,7 +19,7 @@ These are individual reports, not an independent certification or a guarantee ac
 - Charge-port cover open/close behavior.
 - Fresh open/closed position feedback across vehicles and sleep states.
 - Watch relaying, locked-phone mode and specific device configurations.
-- Action Button routing on supported iPhones and Apple Watch Ultra.
+- Action Button routing on supported iPhones. (Apple Watch Ultra running Unlatch Driver Door was confirmed by the developer on 26 November 2026 with Handlefree 1.0.6.)
 - Model S and X from 2021, more model years and steering configurations.
 
 The app includes Model 3/S/X/Y appearance choices. Artwork selection does not enable, verify or certify an actuator. Follow the in-app confirmation process for individual controls.

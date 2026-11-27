@@ -1,5 +1,11 @@
 # Showcase changelog
 
+## 2026-11-26: Handlefree 1.0.6
+
+- Screenshots are now Handlefree 1.0.6 simulator screens (EN/DE): Controls, Doors for two, Shortcuts and the new Hold to open (frunk reported open).
+- Features: "Favorites" (retired in the app) replaced by "Hold to open"; the Apple Watch row and docs/COMPATIBILITY.md note that the Apple Watch Ultra Action Button runs Unlatch Driver Door (developer-confirmed, 26 Nov).
+- "Let someone in" describes holding a door or the front seats.
+
 ## 2026-11-16: no free/Pro split, 1.0.5 screenshots
 
 - Owner rule (16 Nov): no "driver door free / Pro" marketing. The "Free and Pro" table is now a short Price section linking to handlefree.app/pricing; the FAQ asks "What does Handlefree cost?"; Pro mentions removed from the notice, the Watch row, the passenger-door answer, docs/COMPATIBILITY.md and the issue-template links.

@@ -17,7 +17,7 @@ Handlefree (früher Teslatch) ist eine native iPhone-App, die die Tesla-Tür dei
 ## Gemacht für den Moment des Einsteigens
 
 <table>
-<tr><td width="33%"><h3>Meine Tür</h3><p>Eine klare Steuerung für die Fahrertür, mit Siri, Kurzbefehlen, Aktionstaste und Kontrollzentrum, damit du den Zugang wählst, der zu dir passt.</p></td><td width="33%"><h3>Jemanden einsteigen lassen</h3><p>Wähle eine Beifahrertür auf einer Fahrzeugansicht oder lege deine meistgenutzten Steuerungen als Favoriten ab. Jede Tür ist eine eigene, benannte Aktion.</p></td><td width="33%"><h3>Einladen</h3><p>Frunk und Kofferraum erreichst du in derselben Oberfläche. Öffnen und Schließen des elektrischen Kofferraums sind getrennte Aktionen.</p></td></tr>
+<tr><td width="33%"><h3>Meine Tür</h3><p>Eine klare Steuerung für die Fahrertür, mit Siri, Kurzbefehlen, Aktionstaste und Kontrollzentrum, damit du den Zugang wählst, der zu dir passt.</p></td><td width="33%"><h3>Jemanden einsteigen lassen</h3><p>Halte eine Beifahrertür auf der Fahrzeugansicht kurz gedrückt, oder die Vordersitze für beide Vordertüren. Jede Tür ist eine eigene, benannte Aktion.</p></td><td width="33%"><h3>Einladen</h3><p>Frunk und Kofferraum erreichst du in derselben Oberfläche. Öffnen und Schließen des elektrischen Kofferraums sind getrennte Aktionen.</p></td></tr>
 </table>
 
 ### Am echten Auto
@@ -29,11 +29,11 @@ Handlefree (früher Teslatch) ist eine native iPhone-App, die die Tesla-Tür dei
 ### Die App im Detail
 
 <table>
-<tr><td width="50%"><a href="assets/de/01-home.png"><img src="assets/de/01-home.png" alt="Kein Türgriff. Nur ein Tipp. Handlefree öffnet mit deinem Auto: jede Tür, Frunk, Kofferraum und Ladeanschluss da, wo sie am Auto sind, und die Taste zum Entriegeln der Fahrertür" width="100%"></a></td><td width="50%"><a href="assets/de/02-doors-for-two.png"><img src="assets/de/02-doors-for-two.png" alt="Türen für zwei. Einmal halten. Beim Halten der Vordersitze im Auto-Bild leuchten beide Vordertüren auf" width="100%"></a></td></tr>
-<tr><td><a href="assets/de/03-no-app.png"><img src="assets/de/03-no-app.png" alt="App öffnen? Nicht nötig. Kurzbefehle: Wähle, wie du öffnest, per Aktionstaste, Auf Rückseite tippen, Kontrollzentrum und Sperrbildschirm, Siri, Apple Watch und Widgets" width="100%"></a></td><td><a href="assets/de/05-privacy.png"><img src="assets/de/05-privacy.png" alt="Dein Schlüssel. Nur am iPhone. Einstellungen mit Watch-Zugriff, Urlaubsmodus und Signalschutz" width="100%"></a></td></tr>
+<tr><td width="50%"><a href="assets/de/v106-home.jpg"><img src="assets/de/v106-home.jpg" alt="Steuerungsbildschirm von Handlefree 1.0.6: jede Tür, Frunk, Kofferraum und Ladeanschluss da, wo sie am Auto sind, und die Taste zum Entriegeln der Fahrertür" width="100%"></a></td><td width="50%"><a href="assets/de/v106-doors-for-two.jpg"><img src="assets/de/v106-doors-for-two.jpg" alt="Türen für zwei: beide Vordertüren als offen gemeldet, nachdem die Vordersitze gehalten wurden" width="100%"></a></td></tr>
+<tr><td><a href="assets/de/v106-no-app.jpg"><img src="assets/de/v106-no-app.jpg" alt="Kurzbefehle: jede Aktion einmal am Auto getestet, dann bereit für Aktionstaste, Auf Rückseite tippen, Kontrollzentrum, Siri, Apple Watch und Widgets" width="100%"></a></td><td><a href="assets/de/v106-hold-to-open.jpg"><img src="assets/de/v106-hold-to-open.jpg" alt="Halten zum Öffnen, neu in 1.0.6: der Frunk als offen gemeldet, nachdem er im Fahrzeugbild gehalten wurde" width="100%"></a></td></tr>
 </table>
 
-*App-Store-Screenshots von Handlefree 1.0.5, aufgenommen im iOS-Simulator mit Demodaten. Die Grafik zeigt die Oberfläche; sie bestätigt kein bestimmtes Modell, keine Ausstattung und keine tatsächliche Türposition.*
+*Bildschirme von Handlefree 1.0.6, aufgenommen im iOS-Simulator mit Demodaten und simulierten Fahrzeugantworten. Die Grafik zeigt die Oberfläche; sie bestätigt kein bestimmtes Modell, keine Ausstattung und keine tatsächliche Türposition.*
 
 ## Was es nützlich macht
 
@@ -43,9 +43,9 @@ Handlefree (früher Teslatch) ist eine native iPhone-App, die die Tesla-Tür dei
 | **Apple Kurzbefehle und Siri** | Siri-Sätze, native App Intents und fertige Kurzbefehle für unterstützte Aktionen. |
 | **Aktionstaste des iPhone** | Lege einen Tür-Kurzbefehl auf ein iPhone mit Aktionstaste. |
 | **Kontrollzentrum und Sperrbildschirm** | Eine feste Steuerung pro Tür ab iOS 18. Jede öffnet Handlefree und sendet genau diese Tür. |
-| **Apple Watch** | Zugang zur Fahrertür, auch als Komplikation auf dem Zifferblatt, über das gekoppelte iPhone. |
+| **Apple Watch** | Zugang zur Fahrertür, auch als Komplikation auf dem Zifferblatt, über das gekoppelte iPhone. Auf der Apple Watch Ultra kann die Aktionstaste „Fahrertür entriegeln“ ausführen. |
 | **Fahrzeugansicht** | Steuerungen für Türen, Frunk, Kofferraum und Ladeklappe, passend zu deiner Lenkradseite. |
-| **Favoriten** | Zwei häufig genutzte Steuerungen direkt unter der Haupttaste. |
+| **Halten zum Öffnen** | Neu in 1.0.6: Halte eine Tür oder den Frunk im Fahrzeugbild kurz gedrückt. Ein Ring füllt sich, du spürst ein Klicken, und ein Befehl geht raus. Kein zweites Tippen zum Bestätigen. |
 | **Ehrliche Rückmeldung** | Angefragt, vom Auto angenommen, als offen gemeldet oder nicht verfügbar, dazu die Dauer eines abgeschlossenen Befehls. Eine Bestätigung gilt nicht als Beweis, dass sich eine Tür bewegt hat. |
 | **Urlaubsmodus** | Pausiert Handlefree-Befehle, bis du den Modus mit Face ID oder Code beendest. Andere Tesla-Schlüssel und Apps bleiben unberührt. |
 | **Deutsch und Englisch** | Lokalisierte Oberfläche und Kurzbefehl-Begriffe. |
