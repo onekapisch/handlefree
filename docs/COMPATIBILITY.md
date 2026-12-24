@@ -1,12 +1,13 @@
 # Handlefree compatibility
 
-Last reviewed: 9 October 2026.
+Last reviewed: 24 December 2026.
 
 ## Physically tested so far
 
 - **The developer's Model Y:** all four cabin doors, frunk and trunk work in the app, and Shortcuts were confirmed in TestFlight.
 - **A beta tester's Model Y Standard.**
 - **Model 3:** confirmed by owners after the App Store launch (owner report, 8 October 2026).
+- **Cybertruck:** one owner reports that all four doors, the frunk and the charge port (open and close) work, and that Open Trunk drops the tailgate (Handlefree 1.0.3, 9 November 2026). The tailgate closes on the truck, not from the app. Since 1.0.4 the app recognizes a Cybertruck from its VIN and shows its own controls.
 
 ## Cannot pair
 

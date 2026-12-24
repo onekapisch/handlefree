@@ -1,5 +1,12 @@
 # Showcase changelog
 
+## 2026-12-24: Any door. One press.
+
+- New tagline "Any door. One press." / "Jede Tür. Ein Druck.", as on handlefree.app: headline, banner and alternative texts in both languages. The store name stays "Handlefree: Skip the Handle".
+- New banner with the 3D car of handlefree.app, now also in German. The "New release" badge is gone. Credit for the 3D model (joyemeng, CC BY 4.0) at the end of both READMEs and in docs/ASSETS.md.
+- Screenshots are Handlefree 1.0.8 simulator screens (EN/DE): Controls, Doors for two, Shortcuts, Trunk.
+- Facts checked against the App Store and handlefree.app: Norwegian (1.0.7), the Frunk & Trunk widget and Control Center buttons (1.0.8), one owner's Cybertruck. Still not available in France.
+
 ## 2026-11-26: Handlefree 1.0.6
 
 - Screenshots are now Handlefree 1.0.6 simulator screens (EN/DE): Controls, Doors for two, Shortcuts and the new Hold to open (frunk reported open).

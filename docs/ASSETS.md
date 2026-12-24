@@ -1,9 +1,9 @@
 # Approved public assets
 
 - assets/icon.png: developer-approved Handlefree app icon.
-- assets/v106-home.jpg, v106-doors-for-two.jpg, v106-no-app.jpg, v106-hold-to-open.jpg: Handlefree 1.0.6 screens captured in the iOS Simulator (preview fixture with demo data and simulated vehicle responses), unchanged. The older 01–05 PNGs are the 1.0.5 App Store screenshots and are no longer linked.
-- assets/de/: the German captures of the same four 1.0.6 screens, unchanged.
-- assets/handlefree-banner.png: generated for the public showcase and GitHub profile using the profile renderer at onekapisch/onekapisch, scripts/build-bento.mjs (tile-handlefree). It composes the approved icon and transparent door panel without modifying their source pixels. Since the App Store release (7 October 2026) it carries a red "New release" badge, Apple's official "Download on the App Store" badge (no Web chip: Handlefree is an iPhone app) and the tagline "Skip the handle of your Tesla. A simpler way in." instead of BETA.
+- assets/v108-home.jpg, v108-doors-for-two.jpg, v108-no-app.jpg, v108-trunk.jpg: Handlefree 1.0.8 screens captured in the iOS Simulator (preview fixture with demo data and simulated vehicle responses), unchanged. The v106 JPGs and the older 01–05 PNGs show earlier versions and are no longer linked.
+- assets/de/: the German captures of the same four 1.0.8 screens, unchanged.
+- assets/handlefree-banner.png and assets/de/handlefree-banner.png: "Any door. One press." / "Jede Tür. Ein Druck.", generated with the profile renderer at onekapisch/onekapisch, scripts/build-bento.mjs (tile-handlefree-en and tile-handlefree-de). The car is the 3D car of handlefree.app, a studio rendering without a Tesla logo: "Tesla Model Y 2025" by joyemeng (https://sketchfab.com/joyemeng), CC BY 4.0, changed. Keep this credit in both READMEs as long as the banner is used. It carries Apple's official "Download on the App Store" badge and no Web chip (Handlefree is an iPhone app).
 - assets/appstore-badge-en.svg and appstore-badge-de.svg: Apple's official "Download on the App Store" badges (black, English and German), unchanged, as used on handlefree.app. Use them only to link to the Handlefree App Store listing, under Apple's marketing guidelines.
 - assets/real-car-en.jpg and real-car-de.jpg: still frames of the real-car clip on handlefree.app (the developer's own recording: one press on the iPhone Action Button unlatches the driver door). Third-party number plates and personal details are blurred; keep them blurred in any crop.
 
