@@ -1,4 +1,4 @@
-<a href="https://handlefree.app/"><img src="assets/handlefree-banner.png?v=20261224" width="100%" alt="Any door. One press. Handlefree for your Tesla: iPhone, Action Button, Siri and Control Center. A dark car seen from the side, red light in the gaps of two unlatched doors. Visit handlefree.app."></a>
+<a href="https://handlefree.app/"><img src="assets/handlefree-banner.png?v=2" width="100%" alt="Any door. One press. Handlefree for your Tesla: iPhone, Action Button, Siri and Control Center. A dark car seen from the side, red light in the gaps of two unlatched doors. Visit handlefree.app."></a>
 
 # Handlefree · Any door. One press.
 
@@ -17,7 +17,7 @@ Handlefree (formerly Teslatch) is a native iPhone app that opens the Tesla door 
 ## Built for the moment you get in
 
 <table>
-<tr><td width="33%"><h3>My door</h3><p>A focused driver-door control, with Siri, Shortcuts, Action Button and Control Center access so you can use the entry point that suits you.</p></td><td width="33%"><h3>Let someone in</h3><p>Hold a passenger door on the visual vehicle layout for a moment, or the front seats for both front doors. Each door is a separate, named action.</p></td><td width="33%"><h3>Load the car</h3><p>Reach the frunk and trunk through the same interface. Opening and closing the powered trunk are separate actions.</p></td></tr>
+<tr><td width="33%"><h3>My door</h3><p>A focused driver-door control, with Siri, Shortcuts, Action Button and Control Center access so you can use the entry point that suits you.</p></td><td width="33%"><h3>Let someone in</h3><p>Hold a passenger door on your car for a moment, or the button in the middle for both front doors. Each door is a separate, named action.</p></td><td width="33%"><h3>Load the car</h3><p>The frunk and trunk are on the same car. Hold the trunk to open it, and hold it again to close a powered trunk.</p></td></tr>
 </table>
 
 ### On a real car
@@ -29,11 +29,11 @@ Handlefree (formerly Teslatch) is a native iPhone app that opens the Tesla door 
 ### The app, up close
 
 <table>
-<tr><td width="50%"><a href="assets/v108-home.jpg"><img src="assets/v108-home.jpg" alt="Handlefree 1.0.8 Controls screen: every door, the frunk, trunk and charge port where they are on the car, and the Unlatch Driver Door button" width="100%"></a></td><td width="50%"><a href="assets/v108-doors-for-two.jpg"><img src="assets/v108-doors-for-two.jpg" alt="Doors for two: the front seats are held and a line of light runs to both front doors" width="100%"></a></td></tr>
-<tr><td><a href="assets/v108-no-app.jpg"><img src="assets/v108-no-app.jpg" alt="Shortcuts: each action tested once at the car, then ready for the Action Button, Back Tap, Control Center, Siri, Apple Watch and widgets" width="100%"></a></td><td><a href="assets/v108-trunk.jpg"><img src="assets/v108-trunk.jpg" alt="Trunk: Open Trunk and Close Trunk are two separate actions, with a short safety line" width="100%"></a></td></tr>
+<tr><td width="50%"><a href="assets/v200-home.jpg"><img src="assets/v200-home.jpg" alt="Handlefree 2.0: a white Model Y fills the screen, with a point of light on every door, the frunk, the trunk and the charge port, and the Unlatch Driver Door button" width="100%"></a></td><td width="50%"><a href="assets/v200-doors-for-two.jpg"><img src="assets/v200-doors-for-two.jpg" alt="Doors for two: a red Model 3 with both front doors reported open" width="100%"></a></td></tr>
+<tr><td><a href="assets/v200-trunk.jpg"><img src="assets/v200-trunk.jpg" alt="Trunk: a blue Model X with the trunk reported open" width="100%"></a></td><td><a href="assets/v200-color.jpg"><img src="assets/v200-color.jpg" alt="Choosing the paint: a Model S in Frost Blue Metallic above the row of paints" width="100%"></a></td></tr>
 </table>
 
-*Handlefree 1.0.8 screens, captured in the iOS Simulator with demo data and simulated vehicle responses. The artwork illustrates the interface; it does not certify a particular model, trim or physical door position.*
+*Handlefree 2.0 screens, captured in the iOS Simulator with demo data and simulated vehicle responses. The pictures illustrate the interface; they do not certify a particular model, trim or physical door position, and the paints come close without being an exact match. 3D car based on [a model by joyemeng](https://sketchfab.com/joyemeng), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), changed.*
 
 ## What makes it useful
 
@@ -43,11 +43,11 @@ Handlefree (formerly Teslatch) is a native iPhone app that opens the Tesla door 
 | **Apple Shortcuts and Siri** | Siri phrases, native App Intents and ready-made Shortcuts for supported actions. |
 | **iPhone Action Button** | Assign a door Shortcut on an iPhone with an Action Button. |
 | **Control Center and Lock Screen** | One fixed control per door on iOS 18 or later, plus Open Frunk and Open Trunk. Each opens Handlefree and sends exactly that action. |
-| **Widgets** | Home Screen and StandBy widgets for the doors, and new in 1.0.8 one for the frunk and trunk (open only; closing the trunk stays in the app). |
+| **Widgets** | Home Screen and StandBy widgets for the doors, and one for the frunk and trunk (open only; closing the trunk stays in the app). |
 | **Apple Watch** | Driver-door access, including a watch-face complication, relayed through the paired iPhone. On Apple Watch Ultra, the Action Button can run Unlatch Driver Door. |
-| **Visual vehicle controls** | Spatial door, frunk, trunk and charge-port cover controls, mapped to your steering side. |
-| **Hold to open** | Hold a door or the frunk on the car picture for a moment. A ring fills, you feel a click, and one command goes out. No second tap to confirm. |
-| **Honest feedback** | Requested, accepted by the car, reported open or unavailable, plus how long a completed command took. A command acknowledgement is not treated as proof that a door moved. |
+| **Your car on the screen** | Model Y, Model Y Standard, Model 3, Model S or Model X, in the paint you choose and mapped to your steering side. A Cybertruck has its own controls. |
+| **Hold to open** | Hold a door, the frunk, the trunk or the charge port. A line of light runs along its edge, your iPhone builds a gentle vibration, and one command goes out. Let go early and nothing is sent. |
+| **Honest feedback** | Requested, accepted by the car, reported open or unavailable, plus how long a completed command took. A part opens on the screen only when the car reports it. A command acknowledgement is not treated as proof that a door moved. |
 | **Holiday Mode** | Pause Handlefree commands until you turn the mode off with Face ID or your passcode. Other Tesla keys and apps are unaffected. |
 | **English, German and Norwegian** | Localized app interface, Watch app and Siri phrases. Norwegian since 1.0.7. |
 
@@ -148,4 +148,4 @@ Built by **OneKapisch**, an independent software studio from 🇩🇪
 
 Handlefree is an independent app and is not affiliated with or endorsed by Tesla, Inc. Tesla and vehicle model names belong to their respective owners. Apple, iPhone, Apple Watch, Siri and TestFlight are trademarks of Apple Inc. Artwork is stylized, not official Tesla CAD. The car in the banner is a studio rendering, not a photo: 3D model ["Tesla Model Y 2025"](https://sketchfab.com/joyemeng) by joyemeng, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), changed.
 
-<sub>Product information reviewed 24 December 2026. Availability, prices and capabilities may change; handlefree.app has the current details.</sub>
+<sub>Product information reviewed 26 December 2026. Availability, prices and capabilities may change; handlefree.app has the current details.</sub>

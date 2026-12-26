@@ -1,5 +1,11 @@
 # Showcase changelog
 
+## Handlefree 2.0 (28 December 2026)
+
+- Screenshots are Handlefree 2.0 simulator screens (EN/DE): your car, Doors for two, trunk, paint, with the credit for the 3D car.
+- Texts: hold a door, the frunk, the trunk or the charge port; one button in the middle for both front doors; the trunk closes the same way; the car on the screen in your paint.
+- Banner: the car now has black door handles.
+
 ## 2026-12-24: Any door. One press.
 
 - New tagline "Any door. One press." / "Jede Tür. Ein Druck.", as on handlefree.app: headline, banner and alternative texts in both languages. The store name stays "Handlefree: Skip the Handle".

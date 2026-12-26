@@ -1,6 +1,6 @@
 # Handlefree compatibility
 
-Last reviewed: 24 December 2026.
+Last reviewed: 26 December 2026.
 
 ## Physically tested so far
 
@@ -23,7 +23,7 @@ These are individual reports, not an independent certification or a guarantee ac
 - Action Button routing on supported iPhones. (Apple Watch Ultra running Unlatch Driver Door was confirmed by the developer on 26 November 2026 with Handlefree 1.0.6.)
 - Model S and X from 2021, more model years and steering configurations.
 
-The app includes Model 3/S/X/Y appearance choices. Artwork selection does not enable, verify or certify an actuator. Follow the in-app confirmation process for individual controls.
+The app shows a Model Y, Model Y Standard, Model 3, Model S or Model X in the paint you choose; a Cybertruck keeps its own controls. The car on the screen does not enable, verify or certify an actuator. Follow the in-app confirmation process for individual controls.
 
 ## Requirements and limits
 

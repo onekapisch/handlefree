@@ -1,4 +1,4 @@
-<a href="https://handlefree.app/de/"><img src="assets/de/handlefree-banner.png?v=20261224" width="100%" alt="Jede Tür. Ein Druck. Handlefree für deinen Tesla: iPhone, Aktionstaste, Siri und Kontrollzentrum. Ein dunkles Auto von der Seite, rotes Licht in den Spalten zweier entriegelter Türen. Zu handlefree.app."></a>
+<a href="https://handlefree.app/de/"><img src="assets/de/handlefree-banner.png?v=2" width="100%" alt="Jede Tür. Ein Druck. Handlefree für deinen Tesla: iPhone, Aktionstaste, Siri und Kontrollzentrum. Ein dunkles Auto von der Seite, rotes Licht in den Spalten zweier entriegelter Türen. Zu handlefree.app."></a>
 
 # Handlefree · Jede Tür. Ein Druck.
 
@@ -17,7 +17,7 @@ Handlefree (früher Teslatch) ist eine native iPhone-App, die die Tesla-Tür dei
 ## Gemacht für den Moment des Einsteigens
 
 <table>
-<tr><td width="33%"><h3>Meine Tür</h3><p>Eine klare Steuerung für die Fahrertür, mit Siri, Kurzbefehlen, Aktionstaste und Kontrollzentrum, damit du den Zugang wählst, der zu dir passt.</p></td><td width="33%"><h3>Jemanden einsteigen lassen</h3><p>Halte eine Beifahrertür auf der Fahrzeugansicht kurz gedrückt, oder die Vordersitze für beide Vordertüren. Jede Tür ist eine eigene, benannte Aktion.</p></td><td width="33%"><h3>Einladen</h3><p>Frunk und Kofferraum erreichst du in derselben Oberfläche. Öffnen und Schließen des elektrischen Kofferraums sind getrennte Aktionen.</p></td></tr>
+<tr><td width="33%"><h3>Meine Tür</h3><p>Eine klare Steuerung für die Fahrertür, mit Siri, Kurzbefehlen, Aktionstaste und Kontrollzentrum, damit du den Zugang wählst, der zu dir passt.</p></td><td width="33%"><h3>Jemanden einsteigen lassen</h3><p>Halte eine Mitfahrertür an deinem Auto kurz gedrückt, oder die Taste in der Mitte für beide Vordertüren. Jede Tür ist eine eigene, benannte Aktion.</p></td><td width="33%"><h3>Einladen</h3><p>Frunk und Kofferraum sind am selben Auto. Halte den Kofferraum zum Öffnen und noch einmal, um einen elektrischen Kofferraum zu schließen.</p></td></tr>
 </table>
 
 ### Am echten Auto
@@ -29,11 +29,11 @@ Handlefree (früher Teslatch) ist eine native iPhone-App, die die Tesla-Tür dei
 ### Die App im Detail
 
 <table>
-<tr><td width="50%"><a href="assets/de/v108-home.jpg"><img src="assets/de/v108-home.jpg" alt="Steuerungsbildschirm von Handlefree 1.0.8: jede Tür, Frunk, Kofferraum und Ladeanschluss da, wo sie am Auto sind, und die Taste zum Entriegeln der Fahrertür" width="100%"></a></td><td width="50%"><a href="assets/de/v108-doors-for-two.jpg"><img src="assets/de/v108-doors-for-two.jpg" alt="Türen für zwei: Die Vordersitze werden gehalten, eine Lichtlinie läuft zu beiden Vordertüren" width="100%"></a></td></tr>
-<tr><td><a href="assets/de/v108-no-app.jpg"><img src="assets/de/v108-no-app.jpg" alt="Kurzbefehle: jede Aktion einmal am Auto getestet, dann bereit für Aktionstaste, Auf Rückseite tippen, Kontrollzentrum, Siri, Apple Watch und Widgets" width="100%"></a></td><td><a href="assets/de/v108-trunk.jpg"><img src="assets/de/v108-trunk.jpg" alt="Kofferraum: Öffnen und Schließen sind zwei getrennte Aktionen, mit einem kurzen Sicherheitshinweis" width="100%"></a></td></tr>
+<tr><td width="50%"><a href="assets/de/v200-home.jpg"><img src="assets/de/v200-home.jpg" alt="Handlefree 2.0: Ein weißes Model Y füllt den Bildschirm, mit einem Lichtpunkt an jeder Tür, am Frunk, am Kofferraum und am Ladeanschluss, darunter die Taste zum Entriegeln der Fahrertür" width="100%"></a></td><td width="50%"><a href="assets/de/v200-doors-for-two.jpg"><img src="assets/de/v200-doors-for-two.jpg" alt="Türen für zwei: ein rotes Model 3, beide Vordertüren als offen gemeldet" width="100%"></a></td></tr>
+<tr><td><a href="assets/de/v200-trunk.jpg"><img src="assets/de/v200-trunk.jpg" alt="Kofferraum: ein blaues Model X, Kofferraum als offen gemeldet" width="100%"></a></td><td><a href="assets/de/v200-color.jpg"><img src="assets/de/v200-color.jpg" alt="Lack wählen: ein Model S in Frost Blue Metallic über der Reihe der Farben" width="100%"></a></td></tr>
 </table>
 
-*Bildschirme von Handlefree 1.0.8, aufgenommen im iOS-Simulator mit Demodaten und simulierten Fahrzeugantworten. Die Grafik zeigt die Oberfläche; sie bestätigt kein bestimmtes Modell, keine Ausstattung und keine tatsächliche Türposition.*
+*Bildschirme von Handlefree 2.0, aufgenommen im iOS-Simulator mit Demodaten und simulierten Fahrzeugantworten. Die Bilder zeigen die Oberfläche; sie bestätigen kein bestimmtes Modell, keine Ausstattung und keine tatsächliche Türposition, und die Farben kommen nah heran, ohne eine exakte Kopie zu sein. 3D-Auto auf Basis [eines Modells von joyemeng](https://sketchfab.com/joyemeng), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), verändert.*
 
 ## Was es nützlich macht
 
@@ -43,11 +43,11 @@ Handlefree (früher Teslatch) ist eine native iPhone-App, die die Tesla-Tür dei
 | **Apple Kurzbefehle und Siri** | Siri-Sätze, native App Intents und fertige Kurzbefehle für unterstützte Aktionen. |
 | **Aktionstaste des iPhone** | Lege einen Tür-Kurzbefehl auf ein iPhone mit Aktionstaste. |
 | **Kontrollzentrum und Sperrbildschirm** | Eine feste Steuerung pro Tür ab iOS 18, dazu Frunk öffnen und Kofferraum öffnen. Jede öffnet Handlefree und sendet genau diese Aktion. |
-| **Widgets** | Widgets für die Türen auf dem Home-Bildschirm und in StandBy, neu in 1.0.8 auch eines für Frunk und Kofferraum (nur Öffnen; Schließen bleibt in der App). |
+| **Widgets** | Widgets für die Türen auf dem Home-Bildschirm und in StandBy, dazu eines für Frunk und Kofferraum (nur Öffnen; Schließen bleibt in der App). |
 | **Apple Watch** | Zugang zur Fahrertür, auch als Komplikation auf dem Zifferblatt, über das gekoppelte iPhone. Auf der Apple Watch Ultra kann die Aktionstaste „Fahrertür entriegeln“ ausführen. |
-| **Fahrzeugansicht** | Steuerungen für Türen, Frunk, Kofferraum und Ladeklappe, passend zu deiner Lenkradseite. |
-| **Halten zum Öffnen** | Halte eine Tür oder den Frunk im Fahrzeugbild kurz gedrückt. Ein Ring füllt sich, du spürst ein Klicken, und ein Befehl geht raus. Kein zweites Tippen zum Bestätigen. |
-| **Ehrliche Rückmeldung** | Angefragt, vom Auto angenommen, als offen gemeldet oder nicht verfügbar, dazu die Dauer eines abgeschlossenen Befehls. Eine Bestätigung gilt nicht als Beweis, dass sich eine Tür bewegt hat. |
+| **Dein Auto auf dem Bildschirm** | Model Y, Model Y Standard, Model 3, Model S oder Model X, in dem Lack, den du wählst, und passend zu deiner Lenkradseite. Der Cybertruck hat seine eigene Steuerung. |
+| **Halten zum Öffnen** | Halte eine Tür, den Frunk, den Kofferraum oder den Ladeanschluss. Eine Lichtlinie läuft an der Kante entlang, dein iPhone vibriert sanft, und ein Befehl geht raus. Lässt du früher los, wird nichts gesendet. |
+| **Ehrliche Rückmeldung** | Angefragt, vom Auto angenommen, als offen gemeldet oder nicht verfügbar, dazu die Dauer eines abgeschlossenen Befehls. Auf dem Bildschirm öffnet sich ein Teil erst, wenn das Auto es meldet. Eine Bestätigung gilt nicht als Beweis, dass sich eine Tür bewegt hat. |
 | **Urlaubsmodus** | Pausiert Handlefree-Befehle, bis du den Modus mit Face ID oder Code beendest. Andere Tesla-Schlüssel und Apps bleiben unberührt. |
 | **Deutsch, Englisch und Norwegisch** | Lokalisierte Oberfläche, Watch-App und Siri-Sätze. Norwegisch seit 1.0.7. |
 
@@ -148,4 +148,4 @@ Entwickelt von **OneKapisch**, einem unabhängigen Softwarestudio aus 🇩🇪
 
 Handlefree ist eine unabhängige App und steht in keiner Verbindung zu Tesla, Inc. und wird nicht von Tesla unterstützt. Tesla und Fahrzeugnamen gehören ihren jeweiligen Inhabern. Apple, iPhone, Apple Watch, Siri und TestFlight sind Marken von Apple Inc. Die Grafiken sind stilisiert, keine offiziellen Tesla-CAD-Daten. Das Auto im Banner ist ein Studio-Rendering, kein Foto: 3D-Modell [„Tesla Model Y 2025“](https://sketchfab.com/joyemeng) von joyemeng, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), verändert.
 
-<sub>Produktinformationen geprüft am 24. Dezember 2026. Verfügbarkeit, Preise und Funktionen können sich ändern; aktuelle Angaben findest du auf handlefree.app.</sub>
+<sub>Produktinformationen geprüft am 26. Dezember 2026. Verfügbarkeit, Preise und Funktionen können sich ändern; aktuelle Angaben findest du auf handlefree.app.</sub>
